@@ -521,6 +521,38 @@ html[lang="en"] .dose-samples q { quotes: "\0022" "\0022"; }
   border-radius: 27px;
 }
 
+/* Zwei Geräte: vorn der Heute-Bildschirm, dahinter der Lernen-Bildschirm */
+
+.phone-duo {
+  position: relative;
+  display: inline-block;
+  padding-left: clamp(60px, 19vw, 112px);
+}
+.world--ai .phone-duo { padding-left: 0; padding-right: clamp(60px, 19vw, 112px); }
+
+.phone-duo .phone-shell { position: relative; z-index: 1; }
+
+.phone-duo .phone-shell--back {
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: 50%;
+  padding: 8px;
+  border-radius: 38px;
+  transform: translateY(-50%) rotate(-6deg);
+}
+.world--ai .phone-duo .phone-shell--back {
+  left: auto;
+  right: 0;
+  transform: translateY(-50%) rotate(6deg);
+}
+.phone-shell--back .phone { padding: 9px; border-radius: 31px; }
+.phone-shell--back .phone img {
+  width: min(43vw, 204px);
+  border-radius: 22px;
+  opacity: 0.62;
+}
+
 /* ---------- Methode ---------- */
 
 .method .wrap { padding-top: 120px; padding-bottom: 110px; }
@@ -1424,6 +1456,9 @@ body.legal .foot-copy { border-color: rgba(23, 40, 30, 0.12); }
   .world--ai .world-copy { order: 1; }
   .world--ai .world-visual { order: 2; }
   .phone-shell, .world--ai .phone-shell { transform: none; }
+  .phone img { width: min(52vw, 262px); }
+  .phone-duo .phone-shell--back { transform: translateY(-50%) rotate(-4deg); }
+  .world--ai .phone-duo .phone-shell--back { transform: translateY(-50%) rotate(4deg); }
 
   .ledger dt { min-width: 70px; font-size: 1.6rem; }
 
