@@ -3,25 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PaviLabs: Learning apps, exercises and books</title>
+<title>PaviLabs: Learning apps for security and AI, study tools</title>
 <meta name="description" content="PaviLabs builds learning apps on digital security and artificial intelligence, free online exercises for German upper secondary school, and books by Pavisanth Pathmarajah.">
 <link rel="canonical" href="https://pavilabs.de/">
 <link rel="alternate" hreflang="de" href="https://pavilabs.de/de/">
 <link rel="alternate" hreflang="en" href="https://pavilabs.de/">
+<link rel="alternate" hreflang="x-default" href="https://pavilabs.de/">
 <link rel="icon" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" sizes="48x48" href="/assets/favicon-48.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<meta property="og:title" content="PaviLabs: Learning apps, exercises and books">
+<meta property="og:title" content="PaviLabs: Learning apps for security and AI, study tools">
 <meta property="og:description" content="Knowledge you can put to use straight away: learning apps, free exercises and books.">
 <meta property="og:image" content="https://pavilabs.de/assets/og.png">
 <meta property="og:url" content="https://pavilabs.de/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="PaviLabs">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PaviLabs logo: a tree whose branches turn into circuit traces">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1D13">
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://pavilabs.de/#org",
+   "name": "PaviLabs",
+   "url": "https://pavilabs.de/",
+   "logo": "https://pavilabs.de/assets/apple-touch-icon.png",
+   "founder": {
+    "@id": "https://pavilabs.de/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://pavilabs.de/#person",
+   "name": "Pavisanth Pathmarajah",
+   "url": "https://pavilabs.de/about.html",
+   "sameAs": [
+    "https://www.linkedin.com/in/pavisanth/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pavilabs.de/#website",
+   "name": "PaviLabs",
+   "url": "https://pavilabs.de/",
+   "inLanguage": [
+    "en",
+    "de"
+   ],
+   "publisher": {
+    "@id": "https://pavilabs.de/#org"
+   }
+  },
   {
    "@type": "SoftwareApplication",
    "name": "Daily Dose of Security",
@@ -43,13 +83,10 @@
     "priceCurrency": "EUR"
    },
    "author": {
-    "@type": "Person",
-    "name": "Pavisanth Pathmarajah"
+    "@id": "https://pavilabs.de/#person"
    },
    "publisher": {
-    "@type": "Organization",
-    "name": "PaviLabs",
-    "url": "https://pavilabs.de/"
+    "@id": "https://pavilabs.de/#org"
    }
   },
   {
@@ -73,13 +110,10 @@
     "priceCurrency": "EUR"
    },
    "author": {
-    "@type": "Person",
-    "name": "Pavisanth Pathmarajah"
+    "@id": "https://pavilabs.de/#person"
    },
    "publisher": {
-    "@type": "Organization",
-    "name": "PaviLabs",
-    "url": "https://pavilabs.de/"
+    "@id": "https://pavilabs.de/#org"
    }
   }
  ]
@@ -175,7 +209,7 @@
         </div>
       </div>
       <div class="world-visual reveal">
-        <div class="phone-shell"><div class="phone"><img src="/assets/shot-security-dark.webp" alt="Daily Dose of Security: the Today screen with the daily dose, in dark mode" width="262" height="626" loading="lazy"></div></div>
+        <div class="phone-duo"><div class="phone-shell phone-shell--back"><div class="phone"><img src="/assets/shot-security-learn-en.webp" alt="Daily Dose of Security: the Learn screen with the current lesson, practice mode and learning paths" width="204" height="441" loading="lazy"></div></div><div class="phone-shell"><div class="phone"><img src="/assets/shot-security-today-en.webp" alt="Daily Dose of Security: the Today screen with the next lesson and the daily goal" width="262" height="567" loading="lazy"></div></div></div>
       </div>
     </div>
   </section>
@@ -214,7 +248,7 @@
         </div>
       </div>
       <div class="world-visual reveal">
-        <div class="phone-shell"><div class="phone"><img src="/assets/shot-ai-dark.webp" alt="Daily Dose of AI: the Today screen with the daily dose, in dark mode" width="262" height="626" loading="lazy"></div></div>
+        <div class="phone-duo"><div class="phone-shell phone-shell--back"><div class="phone"><img src="/assets/shot-ai-learn-en.webp" alt="Daily Dose of AI: the Learn screen with the current lesson, practice mode and learning paths" width="204" height="441" loading="lazy"></div></div><div class="phone-shell"><div class="phone"><img src="/assets/shot-ai-today-en.webp" alt="Daily Dose of AI: the Today screen with the next lesson and the daily goal" width="262" height="567" loading="lazy"></div></div></div>
       </div>
     </div>
   </section>
